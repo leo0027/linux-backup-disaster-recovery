@@ -1,0 +1,9 @@
+[Tue May 12 06:11:52 UTC 2026] Backup Started
+sending incremental file list
+created directory /root/linux-backup-disaster-recovery/backup//temp_backup
+./
+test.txt
+
+sent 129 bytes  received 117 bytes  492.00 bytes/sec
+total size is 7  speedup is 0.03
+[Tue May 12 06:11:52 UTC 2026] Backup Completed Successfully
